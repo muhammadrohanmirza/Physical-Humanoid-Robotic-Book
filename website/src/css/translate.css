@@ -1,0 +1,484 @@
+/**
+ * Translate Button Styles - Nvidia Professional Theme
+ * Dark Green + White + Gray (Clean & Serious)
+ * Optimized for Urdu translation feature
+ */
+
+.translate-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: white;
+  border: 2px solid #E2E8F0;
+  border-radius: 8px;
+  color: #064E3B;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.3px;
+}
+
+.translate-button:hover {
+  background: #F8FAF9;
+  border-color: #10B981;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15);
+}
+
+.translate-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(16, 185, 129, 0.1);
+}
+
+.translate-button:focus {
+  outline: 2px solid #10B981;
+  outline-offset: 2px;
+}
+
+.translate-icon {
+  flex-shrink: 0;
+  color: #10B981;
+  font-size: 16px;
+}
+
+.translate-text {
+  font-size: 16px;
+  font-weight: 600;
+  user-select: none;
+  /* Urdu text in Arabic script */
+  font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', Arial, sans-serif;
+  color: #064E3B;
+}
+
+.translate-label {
+  user-select: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  color: #047857;
+  font-weight: 700;
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .translate-button {
+  background: #1E293B;
+  border-color: #334155;
+  color: #F1F5F9;
+}
+
+[data-theme='dark'] .translate-button:hover {
+  background: #0f1419;
+  border-color: #10B981;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+[data-theme='dark'] .translate-icon {
+  color: #34D399;
+}
+
+[data-theme='dark'] .translate-text {
+  color: #F1F5F9;
+}
+
+[data-theme='dark'] .translate-label {
+  color: #6EE7B7;
+}
+
+/* Primary variant - for emphasis */
+.translate-button-primary {
+  background: linear-gradient(135deg, #064E3B 0%, #10B981 100%);
+  border-color: transparent;
+  color: #F1F5F9;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
+}
+
+.translate-button-primary:hover {
+  background: linear-gradient(135deg, #047857 0%, #059669 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+}
+
+.translate-button-primary .translate-icon,
+.translate-button-primary .translate-text,
+.translate-button-primary .translate-label {
+  color: #F1F5F9;
+}
+
+[data-theme='dark'] .translate-button-primary {
+  background: linear-gradient(135deg, #047857 0%, #10B981 100%);
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+[data-theme='dark'] .translate-button-primary:hover {
+  background: linear-gradient(135deg, #064E3B 0%, #059669 100%);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.45);
+}
+
+/* Outline variant */
+.translate-button-outline {
+  background: transparent;
+  border: 2px solid #10B981;
+  color: #047857;
+}
+
+.translate-button-outline:hover {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: #064E3B;
+}
+
+.translate-button-outline .translate-icon {
+  color: #10B981;
+}
+
+[data-theme='dark'] .translate-button-outline {
+  border-color: #34D399;
+  color: #34D399;
+}
+
+[data-theme='dark'] .translate-button-outline:hover {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: #10B981;
+  color: #10B981;
+}
+
+/* Active/Selected state - when Urdu is active */
+.translate-button-active {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: #10B981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.translate-button-active .translate-icon {
+  color: #064E3B;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+[data-theme='dark'] .translate-button-active {
+  background: rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+[data-theme='dark'] .translate-button-active .translate-icon {
+  color: #10B981;
+}
+
+/* Disabled state */
+.translate-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.translate-button:disabled:hover {
+  background: white;
+  border-color: #E2E8F0;
+  transform: none;
+  box-shadow: none;
+}
+
+[data-theme='dark'] .translate-button:disabled:hover {
+  background: #1E293B;
+  border-color: #334155;
+}
+
+/* Loading state */
+.translate-button-loading {
+  position: relative;
+  pointer-events: none;
+}
+
+.translate-button-loading .translate-text,
+.translate-button-loading .translate-label,
+.translate-button-loading .translate-icon {
+  opacity: 0.5;
+}
+
+.translate-button-loading::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 2px solid transparent;
+  border-top-color: #10B981;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+[data-theme='dark'] .translate-button-loading::after {
+  border-top-color: #34D399;
+}
+
+/* Language indicator badge */
+.translate-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  background: #10B981;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);
+}
+
+[data-theme='dark'] .translate-badge {
+  border-color: #1E293B;
+}
+
+/* Button group for language switcher */
+.translate-button-group {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: #F8FAFC;
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+}
+
+[data-theme='dark'] .translate-button-group {
+  background: #0f1419;
+  border-color: #334155;
+}
+
+.translate-button-group .translate-button {
+  margin: 0;
+  border-radius: 6px;
+}
+
+/* Size variants */
+.translate-button-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  gap: 6px;
+}
+
+.translate-button-sm .translate-icon {
+  font-size: 14px;
+}
+
+.translate-button-sm .translate-text {
+  font-size: 14px;
+}
+
+.translate-button-lg {
+  padding: 12px 24px;
+  font-size: 16px;
+  gap: 10px;
+}
+
+.translate-button-lg .translate-icon {
+  font-size: 20px;
+}
+
+.translate-button-lg .translate-text {
+  font-size: 18px;
+}
+
+/* Icon-only variant for compact spaces */
+.translate-button-icon-only {
+  padding: 8px;
+  min-width: 40px;
+  justify-content: center;
+}
+
+.translate-button-icon-only .translate-text,
+.translate-button-icon-only .translate-label {
+  display: none;
+}
+
+/* Tooltip for better UX */
+.translate-button[data-tooltip] {
+  position: relative;
+}
+
+.translate-button[data-tooltip]:hover::before {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  background: #1E293B;
+  color: #F1F5F9;
+  font-size: 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  animation: tooltipFadeIn 0.2s ease;
+}
+
+.translate-button[data-tooltip]:hover::after {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #1E293B;
+  margin-bottom: 2px;
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+[data-theme='dark'] .translate-button[data-tooltip]:hover::before {
+  background: #0f1419;
+  border: 1px solid #334155;
+}
+
+[data-theme='dark'] .translate-button[data-tooltip]:hover::after {
+  border-top-color: #0f1419;
+}
+
+/* Responsive - show only flag/icon on small screens */
+@media (max-width: 768px) {
+  .translate-button {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .translate-label {
+    display: none;
+  }
+
+  .translate-button {
+    padding: 8px 12px;
+  }
+  
+  .translate-icon {
+    font-size: 18px;
+  }
+}
+
+/* RTL support for Urdu content */
+[data-language='urdu'] {
+  direction: rtl;
+  text-align: right;
+}
+
+[data-language='urdu'] article {
+  direction: rtl;
+}
+
+[data-language='urdu'] .markdown h1,
+[data-language='urdu'] .markdown h2,
+[data-language='urdu'] .markdown h3 {
+  text-align: right;
+  border-right: 4px solid #10B981;
+  border-left: none;
+  padding-right: 1rem;
+  padding-left: 0;
+}
+
+[data-language='urdu'] .markdown h1 {
+  border-right: none;
+  border-bottom: 3px solid #10B981;
+}
+
+[data-language='urdu'] code {
+  direction: ltr;
+  display: inline-block;
+}
+
+[data-language='urdu'] pre {
+  direction: ltr;
+  text-align: left;
+}
+
+[data-language='urdu'] .markdown ul,
+[data-language='urdu'] .markdown ol {
+  padding-right: 24px;
+  padding-left: 0;
+}
+
+[data-language='urdu'] .translate-button-group {
+  flex-direction: row-reverse;
+}
+
+/* Urdu font optimization */
+[data-language='urdu'] {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Arial', sans-serif;
+  line-height: 2;
+}
+
+[data-language='urdu'] h1,
+[data-language='urdu'] h2,
+[data-language='urdu'] h3 {
+  line-height: 1.8;
+}
+
+/* Accessibility - keyboard navigation */
+.translate-button:focus-visible {
+  outline: 2px solid #10B981;
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .translate-button,
+  .translate-button::before,
+  .translate-button::after,
+  .translate-button-active .translate-icon {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .translate-button {
+    border-width: 2px;
+  }
+  
+  .translate-button:focus {
+    outline-width: 3px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .translate-button {
+    display: none;
+  }
+  
+  /* Show Urdu content in print */
+  [data-language='urdu'] {
+    display: block;
+  }
+}

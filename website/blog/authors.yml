@@ -1,0 +1,22 @@
+# Blog Authors
+# Add your team members here
+
+john-doe:
+  name: John Doe
+  title: Physical AI Researcher
+  url: https://example.com
+  image_url: https://github.com/yourusername.png
+  page: true
+  socials:
+    github: yourusername
+    linkedin: yourusername
+
+jane-smith:
+  name: Jane Smith
+  title: Robotics Engineer
+  url: https://example.com
+  image_url: https://github.com/yourusername.png
+  page: true
+  socials:
+    github: yourusername
+    linkedin: yourusername
